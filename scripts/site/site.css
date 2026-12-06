@@ -177,3 +177,10 @@ button.planet-image{display:block;width:100%;padding:0;border:0;border-radius:0;
 .citation-record strong{display:block;margin-bottom:6px;font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em}
 .citation-record cite{font-style:normal}.doi-badge{display:inline-block;margin-top:3px;max-width:100%}.doi-badge img{width:auto;height:20px;filter:grayscale(1)}
 @media(max-width:760px){.citation-record{grid-template-columns:1fr;gap:16px}.citation-record p{font-size:12px}}
+
+/* Themed scrollbar matching kuber.studio */
+html { scrollbar-color: #5abb9a #111; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #5abb9a; border-radius: 5px; border: 2px solid #111; }
+::-webkit-scrollbar-thumb:hover { background: #6fd6ae; }
