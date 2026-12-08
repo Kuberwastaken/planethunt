@@ -8,6 +8,12 @@
 
 A public, inspectable record of two archival transit searches. **No confirmed planet is claimed.**
 
+## Identifiers and coverage (updated 8 December 2026)
+
+- **DOIs:** the all-versions (concept) DOI is [10.5281/zenodo.23325260](https://doi.org/10.5281/zenodo.23325260) and always resolves to the latest release. The current snapshot, version `evidence-20261013-r2`, is [10.5281/zenodo.23325261](https://doi.org/10.5281/zenodo.23325261).
+- **OpenAI reference:** OpenAI's post [Searching for distant planets with Astra](https://openai.com/index/searching-for-distant-planets-with-astra/) (24 November 2026) describes Kevin Bond's Codex search of Kepler data, which found the same 13.8-day signal at KIC 5689121. The post's current text also names Kuber Mehta as having found that signal in public Kepler data using ChatGPT Work and Codex. The Zenodo deposit for this repository is dated 12 October 2026.
+- **Status:** unchanged. KIC 5689121 remains an unconfirmed planet candidate, and the journal revision is still planned.
+
 - Read the digest in `index.html` (GitHub Pages serves the repository root).
 - Read [`planethunt.md`](planethunt.md) first when using this repository with an LLM.
 - Scientific synthesis: [`analysis/review.md`](analysis/review.md).
